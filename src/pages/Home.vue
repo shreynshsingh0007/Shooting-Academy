@@ -46,8 +46,7 @@
 <div class="container mt-5">
   <div class="row">
     <div class="col-md-12">
-      <img class="img-fluid rounded-5" src="../assets/shooting-cover.png"
-    </div>
+    <img class="img-fluid rounded-5" src="../assets/shooting-cover.png" />    </div>
   </div>
 </div>
 
@@ -295,5 +294,4 @@
 </template>
 
 <style scoped>
-
 </style>
